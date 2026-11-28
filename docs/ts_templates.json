@@ -1,0 +1,373 @@
+{
+ "schema": "ts_templates/v1 (three-center XAT TS geometry templates)",
+ "frame": "x = unit(spiro - C*); z = dienyl normal toward the face (syn = vinyl C3-Br face = C4-aryl side); y = z x x",
+ "basis_at_Br": "orthonormal triad at Br_t: b1 = unit(C*-Br_t); b2 = unit(z_face - (z_face.b1)b1); b3 = b1 x b2; N/T comps are components of unit(N-Br_t) and unit(centroid(DBH heavy)-Br_t) in (b1,b2,b3)",
+ "r_NBr_model": "r(N-Br) = 1.85 + (2.95 - r(C*-Br))  [hardcoded, both faces]",
+ "donor": "ts_opt/DBDMH/1.out",
+ "gold": {
+  "Boc_syn": {
+   "system": "Boc",
+   "face": "syn",
+   "file": "ts_opt/3g-Boc/1-syn.out",
+   "r_CBr_ts": 2.1182,
+   "r_NBr_ts": 2.257,
+   "ang_CBrN_deg": 146.24,
+   "dir_comps_xyz": [
+    -0.37874,
+    -0.04862,
+    0.92423
+   ],
+   "theta_from_normal_deg": 22.45,
+   "phi_from_spiro_deg": -172.69,
+   "N_comps_e123": [
+    -0.83134,
+    -0.43759,
+    -0.34261
+   ],
+   "T_comps_e123": [
+    -0.79551,
+    -0.33909,
+    -0.50217
+   ],
+   "same_side_as_vinyl_Br": true,
+   "vinyl_br_proj_on_z": 2.628,
+   "cstar_out_of_plane_A": 0.073,
+   "cstar": 13,
+   "br_t": 51,
+   "n_donor": 50,
+   "spiro": 2,
+   "n_atoms": 61,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 20,
+    "H": 19,
+    "N": 1,
+    "O": 3
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -9227.95430404,
+   "E0_au": -9227.488375,
+   "n_imag": 1
+  },
+  "Boc_anti": {
+   "system": "Boc",
+   "face": "anti",
+   "file": "ts_opt/3g-Boc/1-anti.out",
+   "r_CBr_ts": 2.6056,
+   "r_NBr_ts": 2.1373,
+   "ang_CBrN_deg": 78.41,
+   "dir_comps_xyz": [
+    -0.54284,
+    0.00714,
+    0.8398
+   ],
+   "theta_from_normal_deg": 32.88,
+   "phi_from_spiro_deg": 179.25,
+   "N_comps_e123": [
+    0.20093,
+    -0.96383,
+    0.1751
+   ],
+   "T_comps_e123": [
+    0.13575,
+    -0.9096,
+    0.39268
+   ],
+   "same_side_as_vinyl_Br": false,
+   "vinyl_br_proj_on_z": -3.243,
+   "cstar_out_of_plane_A": -0.099,
+   "cstar": 13,
+   "br_t": 51,
+   "n_donor": 50,
+   "spiro": 2,
+   "n_atoms": 61,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 20,
+    "H": 19,
+    "N": 1,
+    "O": 3
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -9227.93297795,
+   "E0_au": -9227.467976,
+   "n_imag": 1
+  },
+  "Boc_syn_alt": {
+   "system": "Boc",
+   "face": "syn",
+   "file": "ts_opt/3g-Boc/1-syn-tight.log",
+   "r_CBr_ts": 2.1183,
+   "r_NBr_ts": 2.2569,
+   "ang_CBrN_deg": 146.23,
+   "dir_comps_xyz": [
+    -0.3787,
+    -0.04863,
+    0.92424
+   ],
+   "theta_from_normal_deg": 22.45,
+   "phi_from_spiro_deg": -172.68,
+   "N_comps_e123": [
+    -0.83132,
+    -0.43741,
+    -0.34291
+   ],
+   "T_comps_e123": [
+    -0.79553,
+    -0.33892,
+    -0.50226
+   ],
+   "same_side_as_vinyl_Br": true,
+   "vinyl_br_proj_on_z": 2.628,
+   "cstar_out_of_plane_A": 0.072,
+   "cstar": 13,
+   "br_t": 51,
+   "n_donor": 50,
+   "spiro": 2,
+   "n_atoms": 61,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 20,
+    "H": 19,
+    "N": 1,
+    "O": 3
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -9227.95430406,
+   "E0_au": -9227.488375,
+   "n_imag": 1
+  },
+  "Me_syn": {
+   "system": "Me",
+   "face": "syn",
+   "file": "ts_opt/3a-Me/Me-1-trans.out",
+   "r_CBr_ts": 2.1137,
+   "r_NBr_ts": 2.2562,
+   "ang_CBrN_deg": 146.42,
+   "dir_comps_xyz": [
+    -0.35388,
+    -0.04858,
+    0.93403
+   ],
+   "theta_from_normal_deg": 20.93,
+   "phi_from_spiro_deg": -172.18,
+   "N_comps_e123": [
+    -0.83308,
+    -0.43788,
+    -0.338
+   ],
+   "T_comps_e123": [
+    -0.79364,
+    -0.34489,
+    -0.50119
+   ],
+   "same_side_as_vinyl_Br": true,
+   "vinyl_br_proj_on_z": 2.509,
+   "cstar_out_of_plane_A": 0.081,
+   "cstar": 13,
+   "br_t": 35,
+   "n_donor": 34,
+   "spiro": 2,
+   "n_atoms": 49,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 16,
+    "H": 13,
+    "N": 1,
+    "O": 1
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -8921.7895412,
+   "E0_au": -8921.42263,
+   "n_imag": 1
+  },
+  "Me_anti": {
+   "system": "Me",
+   "face": "anti",
+   "file": "ts_opt/3a-Me/Me-1-cis.out",
+   "r_CBr_ts": 2.5339,
+   "r_NBr_ts": 2.1296,
+   "ang_CBrN_deg": 80.34,
+   "dir_comps_xyz": [
+    -0.23504,
+    0.00478,
+    0.97197
+   ],
+   "theta_from_normal_deg": 13.6,
+   "phi_from_spiro_deg": 178.84,
+   "N_comps_e123": [
+    0.16775,
+    -0.97811,
+    0.12316
+   ],
+   "T_comps_e123": [
+    0.1109,
+    -0.92906,
+    0.3529
+   ],
+   "same_side_as_vinyl_Br": false,
+   "vinyl_br_proj_on_z": -1.467,
+   "cstar_out_of_plane_A": 0.037,
+   "cstar": 13,
+   "br_t": 35,
+   "n_donor": 34,
+   "spiro": 2,
+   "n_atoms": 49,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 16,
+    "H": 13,
+    "N": 1,
+    "O": 1
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -8921.77177105,
+   "E0_au": -8921.405081,
+   "n_imag": 1
+  },
+  "Cy_syn": {
+   "system": "Cy",
+   "face": "syn",
+   "file": "ts_opt/3d-Cy/Cy-1-trans.out",
+   "r_CBr_ts": 2.1131,
+   "r_NBr_ts": 2.2597,
+   "ang_CBrN_deg": 146.18,
+   "dir_comps_xyz": [
+    -0.35427,
+    -0.04859,
+    0.93388
+   ],
+   "theta_from_normal_deg": 20.95,
+   "phi_from_spiro_deg": -172.19,
+   "N_comps_e123": [
+    -0.83076,
+    -0.43864,
+    -0.3427
+   ],
+   "T_comps_e123": [
+    -0.79151,
+    -0.34389,
+    -0.50522
+   ],
+   "same_side_as_vinyl_Br": true,
+   "vinyl_br_proj_on_z": 2.475,
+   "cstar_out_of_plane_A": 0.079,
+   "cstar": 12,
+   "br_t": 34,
+   "n_donor": 33,
+   "spiro": 2,
+   "n_atoms": 62,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 21,
+    "H": 21,
+    "N": 1,
+    "O": 1
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -9116.91932453,
+   "E0_au": -9116.428586,
+   "n_imag": 1
+  },
+  "Cy_anti": {
+   "system": "Cy",
+   "face": "anti",
+   "file": "ts_opt/3d-Cy/Cy-1-cis.out",
+   "r_CBr_ts": 2.5589,
+   "r_NBr_ts": 2.1318,
+   "ang_CBrN_deg": 79.94,
+   "dir_comps_xyz": [
+    -0.28111,
+    0.00486,
+    0.95966
+   ],
+   "theta_from_normal_deg": 16.33,
+   "phi_from_spiro_deg": 179.01,
+   "N_comps_e123": [
+    0.17462,
+    -0.97628,
+    0.12799
+   ],
+   "T_comps_e123": [
+    0.1132,
+    -0.92653,
+    0.35877
+   ],
+   "same_side_as_vinyl_Br": false,
+   "vinyl_br_proj_on_z": -1.454,
+   "cstar_out_of_plane_A": 0.03,
+   "cstar": 12,
+   "br_t": 34,
+   "n_donor": 33,
+   "spiro": 2,
+   "n_atoms": 62,
+   "substrate_comp": {
+    "Br": 1,
+    "C": 21,
+    "H": 21,
+    "N": 1,
+    "O": 1
+   },
+   "dbh_frag_ok": true,
+   "E_SCF_au": -9116.90287041,
+   "E0_au": -9116.412613,
+   "n_imag": 1
+  }
+ },
+ "averaged": {
+  "syn": {
+   "systems": [
+    "Boc",
+    "Me",
+    "Cy"
+   ],
+   "r_CBr_ts_mean": 2.115,
+   "r_NBr_ts_mean": 2.2576,
+   "ang_CBrN_deg_mean": 146.28,
+   "theta_from_normal_deg": 21.44,
+   "phi_from_spiro_deg": 187.65,
+   "dir_comps_xyz": [
+    -0.36232,
+    -0.0486,
+    0.93078
+   ],
+   "N_comps_e123": [
+    -0.83173,
+    -0.43804,
+    -0.3411
+   ],
+   "T_comps_e123": [
+    -0.79356,
+    -0.34263,
+    -0.50286
+   ]
+  },
+  "anti": {
+   "systems": [
+    "Boc",
+    "Me",
+    "Cy"
+   ],
+   "r_CBr_ts_mean": 2.5661,
+   "r_NBr_ts_mean": 2.1329,
+   "ang_CBrN_deg_mean": 79.56,
+   "theta_from_normal_deg": 20.91,
+   "phi_from_spiro_deg": 179.03,
+   "dir_comps_xyz": [
+    -0.35693,
+    0.00566,
+    0.93411
+   ],
+   "N_comps_e123": [
+    0.18117,
+    -0.97313,
+    0.14214
+   ],
+   "T_comps_e123": [
+    0.11998,
+    -0.92197,
+    0.36821
+   ]
+  }
+ }
+}

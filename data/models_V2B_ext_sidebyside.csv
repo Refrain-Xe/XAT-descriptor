@@ -1,0 +1,16 @@
+paper_id,series,ring_pattern,vinyl_sub,vinyl_pos,censored,ratio,geom_provider,geom_level_tag,n_conf,single_conformer,yhat_MA_frozen,ddG_exp,resid_exp_minus_pred,dVbur_TS_r2.3_DISPLAY_FAILED_GATE,dVbur_TS_r2.6,Vbur_inplane_mean_r2.8,Vbur_inplane_antiwin_r2.4,Vbur_inplane_antiwin_r2.8,Vbur_inplane_mean_r2.4_above_levbase,Vbur_inplane_mean_r2.8_above_levbase,Vbur_inplane_antiwin_r2.4_above_levbase,Vbur_inplane_antiwin_r2.8_above_levbase
+3m,ring_sub,"7,9-diMe",H,none,Y,>95:5,xtb_me_rot,xtb_relaxed,1,N,-1.4075695605590859,-1.7445,-0.33693043944091405,6.055,11.198,92.963,89.486,76.714,2.77,4.07,0.04,0.04
+3n,ring_sub,"7,9-diOMe",H,none,Y,>95:5,single_conf_DFT,dft_single,1,Y,-1.391513707911896,-1.7445,-0.35298629208810395,6.879,12.326,97.236,94.021,83.974,5.54,8.35,4.04,6.82
+3o,ring_sub,"6,10-diMe",H,none,N,57:43,xtb_me_rot,xtb_relaxed,1,N,-1.541464193416566,-0.167,1.374464193416566,10.851,16.58,88.935,89.421,76.714,0.02,0.05,-0.03,0.04
+3p,ring_sub,6-Me,H,none,N,56:44,xtb_me_rot,xtb_relaxed,1,N,-1.5303327832054903,-0.1429,1.3874327832054902,6.901,12.023,88.901,89.366,76.649,-0.0,0.01,-0.08,-0.02
+3q,vinyl_sub,none,OMe,ortho,Y,>95:5,single_conf_DFT,dft_single,1,Y,-1.4847671427638043,-1.7445,-0.25973285723619566,1.628,5.621,88.897,89.898,77.138,0.02,0.01,-0.08,-0.01
+3r,vinyl_sub,none,CN,ortho,Y,>95:5,single_conf_DFT,dft_single,1,Y,-1.55243097895068,-1.7445,-0.1920690210493199,1.367,3.819,88.881,89.887,77.094,0.01,-0.01,-0.09,-0.06
+3s,vinyl_sub,none,OMe,meta,N,87:13,single_conf_DFT,dft_single,1,Y,-1.4272788461243489,-1.1263,0.3009788461243488,3.971,8.984,88.927,89.909,77.224,0.02,0.04,-0.07,0.07
+3t,vinyl_sub,none,Cl,meta,N,89:11,single_conf_DFT,dft_single,1,Y,-1.4260255996159164,-1.2387,0.18732559961591644,4.058,9.136,88.908,89.887,77.192,0.01,0.02,-0.09,0.04
+3u,vinyl_sub,none,CN,meta,N,92:8,single_conf_DFT,dft_single,1,Y,-1.435003298241025,-1.4471,-0.012096701758975037,3.819,8.941,88.893,89.887,77.224,0.02,0.0,-0.09,0.07
+3v,vinyl_sub,none,OMe,para,N,85:15,single_conf_DFT,dft_single,1,Y,-1.3293013393464947,-1.0277,0.3016013393464947,8.181,14.453,88.904,89.931,77.159,0.03,0.02,-0.05,0.01
+3w,vinyl_sub,none,CO2Et,para,N,87:13,single_conf_DFT,dft_single,1,Y,-1.441214731172497,-1.1263,0.3149147311724969,3.971,8.832,88.882,89.898,77.148,0.01,-0.01,-0.08,-0.0
+3x,vinyl_sub,none,F,para,N,89:11,single_conf_DFT,dft_single,1,Y,-1.4045005071353809,-1.2387,0.16580050713538097,5.273,10.395,88.897,89.909,77.148,0.03,0.01,-0.07,-0.0
+3y,vinyl_alkyl,none,Me,none,N,87:13,single_conf_DFT,dft_single,1,Y,-1.480296533854473,-1.1263,0.35399653385447283,2.083,5.99,88.913,89.844,77.116,0.01,0.02,-0.14,-0.03
+3z,vinyl_sub,none,thienyl,none,N,91:9,single_conf_DFT,dft_single,1,Y,-1.266282053792281,-1.3708,-0.10451794620771904,11.046,18.62,88.892,89.876,77.159,0.05,0.0,-0.1,0.01
+3aa,backbone,naphthyl-fused,H,none,Y,>95:5,single_conf_DFT,dft_single,1,Y,-1.4974043471212053,-1.7445,-0.24709565287879465,8.008,12.088,91.268,89.8,77.17,1.59,2.38,-0.18,0.02

@@ -1,0 +1,28 @@
+paper_id,name,N_sub,N_class,ring_pattern,n_ring_sub,ring_flank_spiro,vinyl_group,vinyl_sub,vinyl_pos,series,yield_pct,syn_pct,anti_pct,ratio_source,censored,ddG_exp_kcal,dft_id,dft_dir,notes
+3a,"3,8-dibromo-1-methyl-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",Me,alkyl,none,0,0,Ph,H,none,N_sub,80,60,40,60:40,N,-0.2402,3b,,
+3b,"3,8-dibromo-1-butyl-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",nBu,alkyl,none,0,0,Ph,H,none,N_sub,83,63,37,63:37,N,-0.3153,3c,,
+3c,"3,8-dibromo-1-isopropyl-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",iPr,alkyl,none,0,0,Ph,H,none,N_sub,70,57,43,57:43,N,-0.167,3d,,
+3d,"3,8-dibromo-1-cyclohexyl-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",Cy,alkyl,none,0,0,Ph,H,none,N_sub,67,55,45,55:45,N,-0.1189,3e,,smiles_ring_numbering:cy
+3e,"1-benzyl-3,8-dibromo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",Bn,alkyl,none,0,0,Ph,H,none,N_sub,72,53,47,53:47,N,-0.0712,3f,,
+3f,"1-benzoyl-3,8-dibromo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",Bz,acyl,none,0,0,Ph,H,none,N_sub,0,,,,N,,3g,,no_reaction
+3g,"tert-butyl 3,8-dibromo-2-oxo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,Ph,H,none,N_sub,86,94,6,94:6,N,-1.6302,3a,,
+3h,"benzyl 3,8-dibromo-2-oxo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Cbz,carbamate,none,0,0,Ph,H,none,N_sub,91,73,26,73:26,N,-0.6117,3h,,
+3i,"3,8-dibromo-1-(ethylsulfonyl)-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",SO2Et,sulfonyl,none,0,0,Ph,H,none,N_sub,77,93,7,93:7,N,-1.5326,3i,,
+3j,"3,8-dibromo-4-phenyl-1-tosyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",Tos,sulfonyl,none,0,0,Ph,H,none,N_sub,75,91,9,91:9,N,-1.3708,3j,,
+3k,"3,8-dibromo-1-((4-(tert-butyl)phenyl)sulfonyl)-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",SO2tBu,sulfonyl,none,0,0,Ph,H,none,N_sub,89,93,7,93:7,N,-1.5326,3k,,
+3l,"3,8-dibromo-1-((4-fluorophenyl)sulfonyl)-4-phenyl-1-azaspiro[4.5]deca-3,6,9-trien-2-one",SO2PhF,sulfonyl,none,0,0,Ph,H,none,N_sub,85,88,12,88:12,N,-1.1805,3l,,
+3m,"tert-butyl 3,8-dibromo-7,9-dimethyl-2-oxo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,"7,9-diMe",2,0,Ph,H,none,ring_sub,84,95,5,>95:5,Y,-1.7445,3m,,censored_ratio_conservative_95:5
+3n,"tert-butyl 3,8-dibromo-7,9-dimethoxy-2-oxo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,"7,9-diOMe",2,0,Ph,H,none,ring_sub,87,95,5,>95:5,Y,-1.7445,3n,,censored_ratio_conservative_95:5
+3o,"tert-butyl 3,8-dibromo-6,10-dimethyl-2-oxo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,"6,10-diMe",2,2,Ph,H,none,ring_sub,46,57,43,57:43,N,-0.167,3o,,
+3p,"tert-butyl 3,8-dibromo-6-methyl-2-oxo-4-phenyl-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,6-Me,1,1,Ph,H,none,ring_sub,66,56,44,56:44,N,-0.1429,3p,,
+3q,"tert-butyl 3,8-dibromo-4-(2-methoxyphenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,2-OMe-Ph,OMe,ortho,vinyl_sub,80,95,5,>95:5,Y,-1.7445,3q,,censored_ratio_conservative_95:5
+3r,"tert-butyl 3,8-dibromo-4-(2-cyanophenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,2-CN-Ph,CN,ortho,vinyl_sub,93,95,5,>95:5,Y,-1.7445,3r,,censored_ratio_conservative_95:5
+3s,"tert-butyl 3,8-dibromo-4-(3-methoxyphenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,3-OMe-Ph,OMe,meta,vinyl_sub,84,87,13,87:13,N,-1.1263,3s,,
+3t,"tert-butyl 3,8-dibromo-4-(3-chlorophenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,3-Cl-Ph,Cl,meta,vinyl_sub,78,89,11,89:11,N,-1.2387,3t,,
+3u,"tert-butyl 3,8-dibromo-4-(3-cyanophenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,3-CN-Ph,CN,meta,vinyl_sub,76,92,8,92:8,N,-1.4471,3u,,
+3v,"tert-butyl 3,8-dibromo-4-(4-methoxyphenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,4-OMe-Ph,OMe,para,vinyl_sub,82,85,15,85:15,N,-1.0277,3v,,
+3w,"tert-butyl 3,8-dibromo-4-(4-(ethoxycarbonyl)phenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,4-CO2Et-Ph,CO2Et,para,vinyl_sub,84,87,13,87:13,N,-1.1263,3w,,
+3x,"tert-butyl 3,8-dibromo-4-(4-fluorophenyl)-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,4-F-Ph,F,para,vinyl_sub,79,89,11,89:11,N,-1.2387,3x,,
+3y,"tert-butyl 3,8-dibromo-4-methyl-2-oxo-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,Me,Me,none,vinyl_alkyl,56,87,13,87:13,N,-1.1263,3y,,
+3z,"tert-butyl 3,8-dibromo-2-oxo-4-(thiophen-2-yl)-1-azaspiro[4.5]deca-3,6,9-triene-1-carboxylate",Boc,carbamate,none,0,0,thiophen-2-yl,thienyl,none,vinyl_sub,74,91,9,91:9,N,-1.3708,3z,,
+3aa,"tert-butyl 4,4'-dibromo-5'-oxo-3'-phenyl-4H-spiro[naphthalene-1,2'-pyrrole]-1'(5'H)-carboxylate",Boc,carbamate,naphthyl-fused,0,0,Ph,H,none,backbone,44,95,5,>95:5,Y,-1.7445,,,censored_ratio_conservative_95:5

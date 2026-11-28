@@ -1,0 +1,13 @@
+paper_id,N_sub,scheme3_yield_pct,scheme3_ratio_syn_anti,scheme3_syn_pct,scheme3_anti_pct,scheme3_ddG_exp_kcal,dioxane_yield_pct,dioxane_ratio_syn_anti,dioxane_syn_pct,dioxane_anti_pct,dioxane_ddG_exp_kcal,ddG_dioxane_minus_scheme3,conflict,conflict_detail,notes
+3a,Me,80,60:40,60,40,-0.2402,80,56:44,56.0,44.0,-0.142885,0.0973,Y,syn%:60.0vs56,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3b,nBu,83,63:37,63,37,-0.3153,79,52:48,52.0,48.0,-0.047424,0.2679,Y,yield:83vs79;syn%:63.0vs52,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3c,iPr,70,57:43,57,43,-0.167,64,57:43,57.0,43.0,-0.166993,0.0,N,,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3d,Cy,67,55:45,55,45,-0.1189,70,50:50,50.0,50.0,0.0,0.1189,Y,yield:67vs70;syn%:55.0vs50;Cy_is_REL_REF_scheme3_55:45_vs_dioxane_50:50,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3e,Bn,72,53:47,53,47,-0.0712,76,54:46,54.0,46.0,-0.095001,-0.0238,Y,yield:72vs76,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3f,Bz,0,,,,,0,none,,,,,N,,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3g,Boc,86,94:6,94,6,-1.6302,68,90:10,90.0,10.0,-1.301822,0.3284,Y,yield:86vs68;syn%:94.0vs90,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3h,Cbz,91,73:26,73,26,-0.6117,82,80:20,80.0,20.0,-0.821359,-0.2097,Y,yield:91vs82;syn%:73.0vs80,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3i,SO2Et,77,93:7,93,7,-1.5326,93,86:14,86.0,14.0,-1.075532,0.4571,Y,yield:77vs93;syn%:93.0vs86,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3j,Tos,75,91:9,91,9,-1.3708,94,84:16,84.0,16.0,-0.982475,0.3883,Y,yield:75vs94;syn%:91.0vs84,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3k,SO2tBu,89,93:7,93,7,-1.5326,92,84:16,84.0,16.0,-0.982475,0.5501,Y,yield:89vs92;syn%:93.0vs84,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference
+3l,SO2PhF,85,88:12,88,12,-1.1805,82,85:15,85.0,15.0,-1.027725,0.1528,Y,yield:85vs82;syn%:88.0vs85,parallel_conditions;scheme3=MTBE;dioxane=4h;Cy=reference

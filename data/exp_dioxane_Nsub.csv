@@ -1,0 +1,13 @@
+paper_id,N_sub,solvent,yield_pct,ratio_syn_anti,exp_syn_frac,exp_cis_frac,ddG_exp_kcal,R_kcal_per_molK,T_K,ddG_formula,notes
+3a,Me,dioxane,80,56:44,0.56,0.44,-0.142885,0.001987204258,298.15,-RT ln(syn/anti),
+3b,nBu,dioxane,79,52:48,0.52,0.48,-0.047424,0.001987204258,298.15,-RT ln(syn/anti),
+3c,iPr,dioxane,64,57:43,0.57,0.43,-0.1669925656491679,0.001987204258,298.15,-RT ln(syn/anti),
+3d,Cy,dioxane,70,50:50,0.5,0.5,0.0,0.001987204258,298.15,-RT ln(syn/anti),Cy_REL_REF_ddG_exp≡0
+3e,Bn,dioxane,76,54:46,0.54,0.46,-0.095001,0.001987204258,298.15,-RT ln(syn/anti),
+3f,Bz,dioxane,0,none,,,,0.001987204258,298.15,-RT ln(syn/anti),Bz_no_reaction_no_ratio
+3g,Boc,dioxane,68,90:10,0.9,0.1,-1.301822,0.001987204258,298.15,-RT ln(syn/anti),
+3h,Cbz,dioxane,82,80:20,0.8,0.2,-0.821359,0.001987204258,298.15,-RT ln(syn/anti),
+3i,SO2Et,dioxane,93,86:14,0.86,0.14,-1.075532,0.001987204258,298.15,-RT ln(syn/anti),
+3j,Tos,dioxane,94,84:16,0.84,0.16,-0.982475,0.001987204258,298.15,-RT ln(syn/anti),
+3k,SO2tBu,dioxane,92,84:16,0.84,0.16,-0.982475,0.001987204258,298.15,-RT ln(syn/anti),
+3l,SO2PhF,dioxane,82,85:15,0.85,0.15,-1.027725,0.001987204258,298.15,-RT ln(syn/anti),
